@@ -1,0 +1,79 @@
+{
+  "hosting": {
+    "public": ".release-not-authorized",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/rodent/rodent-corresponding-source.tar.gz",
+      "**/texel-test-v1426/texel-corresponding-source.tar.gz",
+      "**/third-party/stockfish/stockfish-lite-corresponding-source-v19.0.1.zip",
+      "**/third-party/stockfish/stockfish-js-v19.0.1-source.zip",
+      "**/third-party/stockfish/nn-61e7af4bb97d.nnue",
+      "**/third-party/lichess/lichess-chess-openings-48a8c0e733facfdc9a3723fe882e51ec28014074.zip"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          }
+        ]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/engines/stockfish-19.0.1/**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public,max-age=31536000,immutable"
+          }
+        ]
+      },
+      {
+        "source": "/rodent/*.{js,wasm}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "source": "/texel-test-v1426/*.{js,wasm}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ],
+    "predeploy": [
+      "python3 tools/check_release_gate.py"
+    ]
+  }
+}

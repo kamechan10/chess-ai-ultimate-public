@@ -1,0 +1,265 @@
+Engine: stockfish
+SDK: 6.0.9
+Commit: 9a41c6cfbe002b1a904b39947b307e66e70dd1ec
+.firebaserc: OK
+.gitignore: OK
+README.md: OK
+VALIDATION.txt: OK
+audit/REPORT.txt: OK
+audit/SHA256SUMS.txt: OK
+audit/manifest.json: OK
+diagnostics/texel/SHA256SUMS: OK
+diagnostics/texel/test-results.txt: OK
+diagnostics/texel/texel-cases.js: OK
+diagnostics/texel/texel-test.html: OK
+firebase.json: OK
+public/LICENSE.txt: OK
+public/index.html: OK
+public/licenses.html: OK
+public/privacy.html: OK
+public/rodent/LICENSE.txt: OK
+public/rodent/rodent-core.js: OK
+public/rodent/rodent-core.wasm: OK
+public/rodent/rodent-corresponding-source.tar.gz: OK
+public/rodent/rodent-worker.js: OK
+public/sources.html: OK
+public/texel-test-v1426/COPYING: OK
+public/texel-test-v1426/build-info.txt: OK
+public/texel-test-v1426/texel-corresponding-source.tar.gz: OK
+public/texel-test-v1426/texel-worker.js: OK
+public/texel-test-v1426/texel.js: OK
+public/texel-test-v1426/texel.wasm: OK
+public/third-party/lichess/COPYING.txt: OK
+public/third-party/lichess/README.md: OK
+public/third-party/lichess/a.tsv: OK
+public/third-party/lichess/b.tsv: OK
+public/third-party/lichess/c.tsv: OK
+public/third-party/lichess/d.tsv: OK
+public/third-party/lichess/e.tsv: OK
+public/third-party/lichess/lesson-provenance.tsv: OK
+public/third-party/lichess/lichess-chess-openings-48a8c0e733facfdc9a3723fe882e51ec28014074.zip: OK
+public/third-party/lichess/lichess-commit.json: OK
+public/third-party/lichess/opening-provenance.tsv: OK
+public/third-party/stockfish/AUTHORS: OK
+public/third-party/stockfish/BUILD-ja.txt: OK
+public/third-party/stockfish/Copying.txt: OK
+public/third-party/stockfish/README.md: OK
+public/third-party/stockfish/nn-61e7af4bb97d.nnue: OK
+public/third-party/stockfish/package.json: OK
+public/third-party/stockfish/stockfish-js-v19.0.1-source.zip: OK
+public/third-party/stockfish/stockfish-lite-corresponding-source-v19.0.1.zip: OK
+public/third-party/stockfish/stockfish-v19.0.1-release.json: OK
+tools/check_preparation.py: OK
+tools/check_release_gate.py: OK
+tools/prepare_stockfish.py: OK
+stockfish-19-lite-single.js ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a
+stockfish-19-lite-single.wasm ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de
+静的構成チェック: 合格
+正式公開不可：対応ソース・教材の権利・実機・API・公開先等の最終確認は別途必要です。
+Cloning into '/tmp/tmp.kjuQXzx7UB/emsdk'...
+Note: switching to '5eb0bde7585670252e8ba05e9d361627bffd08b5'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Resolving SDK version '6.0.9' to 'sdk-releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'
+Installing SDK 'sdk-releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'..
+Installing tool 'node-24.19.0-64bit'..
+Downloading: /tmp/tmp.kjuQXzx7UB/emsdk/downloads/node-v24.19.0-linux-x64.tar.xz from https://storage.googleapis.com/webassembly/emscripten-releases-builds/deps/node-v24.19.0-linux-x64.tar.xz, 31633904 Bytes
+ [----------------------------------------------------------------------------]
+Unpacking '/tmp/tmp.kjuQXzx7UB/emsdk/downloads/node-v24.19.0-linux-x64.tar.xz' to '/tmp/tmp.kjuQXzx7UB/emsdk/node/24.19.0_64bit'
+Done installing tool 'node-24.19.0-64bit'.
+Installing tool 'releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'..
+Downloading: /tmp/tmp.kjuQXzx7UB/emsdk/downloads/f04ea239d533260dd1db760dd2d668d5f9a88d6b-wasm-binaries.tar.xz from https://storage.googleapis.com/webassembly/emscripten-releases-builds/linux/f04ea239d533260dd1db760dd2d668d5f9a88d6b/wasm-binaries.tar.xz, 298541944 Bytes
+ [----------------------------------------------------------------------------]
+Unpacking '/tmp/tmp.kjuQXzx7UB/emsdk/downloads/f04ea239d533260dd1db760dd2d668d5f9a88d6b-wasm-binaries.tar.xz' to '/tmp/tmp.kjuQXzx7UB/emsdk/upstream'
+Done installing tool 'releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'.
+Done installing SDK 'sdk-releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'.
+Resolving SDK version '6.0.9' to 'sdk-releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit'
+Setting the following tools as active:
+   node-24.19.0-64bit
+   releases-f04ea239d533260dd1db760dd2d668d5f9a88d6b-64bit
+
+Next steps:
+- To conveniently access emsdk tools from the command line,
+  consider adding the following directories to your PATH:
+    /tmp/tmp.kjuQXzx7UB/emsdk
+    /tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten
+- This can be done for the current shell by running:
+    source "/tmp/tmp.kjuQXzx7UB/emsdk/emsdk_env.sh"
+- Configure emsdk in your shell startup scripts by running:
+    echo 'source "/tmp/tmp.kjuQXzx7UB/emsdk/emsdk_env.sh"' >> $HOME/.bash_profile
+Setting up EMSDK environment (suppress these messages with EMSDK_QUIET=1)
+Adding directories to PATH:
+PATH += /tmp/tmp.kjuQXzx7UB/emsdk
+PATH += /tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten
+
+Setting environment variables:
+PATH = /tmp/tmp.kjuQXzx7UB/emsdk:/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
+EMSDK_NODE = /tmp/tmp.kjuQXzx7UB/emsdk/node/24.19.0_64bit/bin/node
+shared:INFO: (Emscripten: Running sanity checks)
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.9 (4e4223852a0835923411059a3929907d7df1232e)
+Copyright (C) 2026 the Emscripten authors (see AUTHORS.txt)
+This is free and open source software under the MIT license.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+v22.23.5
+cmake version 3.31.6
+61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b  src/nn-61e7af4bb97d.nnue
+src/nn-61e7af4bb97d.nnue: OK
+
+added 11 packages in 4s
+
+> stockfish@19.0.1 build-single-lite
+> node build.js --single-threaded --lite -f --strict-em-check
+
+Embedding nn-61e7af4bb97d.nnue
+make: [Makefile:1413: .depend] Error 1 (ignored)
+Existing nn-61e7af4bb97d.nnue validated, skipping download
+
+Config:
+debug: 'no'
+sanitize: 'none'
+optimize: 'yes'
+arch: 'wasm'
+bits: '64'
+kernel: 'Linux'
+os: 'GNU/Linux'
+prefetch: 'no'
+popcnt: 'yes'
+pext: 'no'
+sse: 'yes'
+mmx: 'no'
+sse2: 'yes'
+ssse3: 'yes'
+sse41: 'yes'
+avx2: 'no'
+avxvnni: 'no'
+avx512: 'no'
+vnni512: 'no'
+avx512icl: 'no'
+altivec: 'no'
+vsx: 'no'
+neon: 'no'
+dotprod: 'no'
+arm_version: '0'
+lsx: 'no'
+lasx: 'no'
+syzygy: 'yes'
+target_windows: ''
+
+Flags:
+CXX: em++
+CXXFLAGS: -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__="19 Lite WASM" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET
+LDFLAGS:  --closure 1 --pre-js emscripten/pre.js --extern-pre-js emscripten/credits-lite.js -s ALLOW_MEMORY_GROWTH=1 -s INITIAL_MEMORY=134217728 -s MAXIMUM_MEMORY=2147483648 -Wno-pthreads-mem-growth -s ENVIRONMENT=web,worker,node -s EXIT_RUNTIME=0 -s MODULARIZE=1 -s EXPORT_NAME=Stockfish -s EXPORTED_RUNTIME_METHODS=ccall -s INCOMING_MODULE_JS_API=wasmBinary,locateFile,print,printErr,instantiateWasm,wasmMemory,mainScriptUrlOrBlob,onExit -s ASYNCIFY=1 -s ASYNCIFY_STACK_SIZE=10485760 -s EXPORTED_FUNCTIONS=[_main,_command,_isSearching] -sSTACK_SIZE=4194304 --extern-pre-js emscripten/extern-pre.js --extern-pre-js emscripten/build-flags.js --extern-pre-js emscripten/extern-pre2.js --extern-post-js emscripten/extern-post.js -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__="19 Lite WASM" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET
+
+Testing config sanity. If this fails, try 'make help' ...
+
+make ARCH=wasm COMP=em++ all
+make[1]: Entering directory '/tmp/tmp.kjuQXzx7UB/source/stockfish.js-0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6/src'
+make[1]: [Makefile:1413: .depend] Error 1 (ignored)
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o attacks.o attacks.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o benchmark.o benchmark.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o bitboard.o bitboard.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o evaluate.o evaluate.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o main.o main.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET  -c -o misc.o misc.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o movegen.o movegen.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o movepick.o movepick.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o position.o position.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o search.o search.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o thread.o thread.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o timeman.o timeman.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o tt.o tt.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o uci.o uci.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o ucioption.o ucioption.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o tune.o tune.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o nnue_accumulator.o nnue/nnue_accumulator.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o nnue_misc.o nnue/nnue_misc.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o network.o nnue/network.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o p_hm.o nnue/features/p_hm.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o engine.o engine.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o score.o score.cpp
+em++ -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET -c -o memory.o memory.cpp
+em++ -o stockfish.js attacks.o benchmark.o bitboard.o evaluate.o main.o misc.o movegen.o movepick.o position.o search.o thread.o timeman.o tt.o uci.o ucioption.o tune.o nnue_accumulator.o nnue_misc.o network.o p_hm.o engine.o score.o memory.o  --closure 1 --pre-js emscripten/pre.js --extern-pre-js emscripten/credits-lite.js -s ALLOW_MEMORY_GROWTH=1 -s INITIAL_MEMORY=134217728 -s MAXIMUM_MEMORY=2147483648 -Wno-pthreads-mem-growth -s ENVIRONMENT=web,worker,node -s EXIT_RUNTIME=0 -s MODULARIZE=1 -s EXPORT_NAME="Stockfish" -s EXPORTED_RUNTIME_METHODS=ccall -s INCOMING_MODULE_JS_API=wasmBinary,locateFile,print,printErr,instantiateWasm,wasmMemory,mainScriptUrlOrBlob,onExit -s ASYNCIFY=1 -s ASYNCIFY_STACK_SIZE=10485760 -s EXPORTED_FUNCTIONS="['_main','_command','_isSearching']" -sSTACK_SIZE=4194304 --extern-pre-js emscripten/extern-pre.js --extern-pre-js emscripten/build-flags.js --extern-pre-js emscripten/extern-pre2.js --extern-post-js emscripten/extern-post.js -D__NO_SYZYGY__ -Wall -Wcast-qual -fno-exceptions -std=c++17 -msimd128 -DPOSIXALIGNEDALLOC -Wno-pthreads-mem-growth -D__EMSCRIPTEN_SINGLE_THREADED__ -D__ENGINE_VERSION__=\""19 Lite WASM"\" -DNDEBUG -O3 -funroll-loops -DIS_64BIT -DNO_PREFETCH -msse3 -DUSE_POPCNT -DUSE_SSE41 -msse4.1 -DUSE_SSSE3 -mssse3 -DUSE_SSE2 -msse2 -DARCH=wasm -flto=full -Xclang -mllvm -Xclang -inline-threshold=500 -DUSE_LITE_NET
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libGL-getprocaddr.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libGL-getprocaddr.a" for subsequent builds)
+system_libs:INFO: compiled 4 inputs in 0.32s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libal.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libal.a" for subsequent builds)
+system_libs:INFO: compiled 1 inputs in 0.11s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libhtml5.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libhtml5.a" for subsequent builds)
+system_libs:INFO: compiled 5 inputs in 0.45s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libstubs.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libstubs.a" for subsequent builds)
+system_libs:INFO: compiled 2 inputs in 0.17s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libnoexit.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libnoexit.a" for subsequent builds)
+system_libs:INFO: compiled 1 inputs in 0.11s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libc.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc.a" for subsequent builds)
+system_libs:INFO: compiled 1076 inputs in 12.13s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libdlmalloc.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libdlmalloc.a" for subsequent builds)
+system_libs:INFO: compiled 2 inputs in 0.32s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libclang_rt.builtins.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libclang_rt.builtins.a" for subsequent builds)
+system_libs:INFO: compiled 184 inputs in 2.53s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libc++-noexcept.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc++-noexcept.a" for subsequent builds)
+system_libs:INFO: compiled 57 inputs in 19.98s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libc++abi-noexcept.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libc++abi-noexcept.a" for subsequent builds)
+system_libs:INFO: compiled 16 inputs in 2.01s
+cache:INFO:  - ok
+cache:INFO: generating system library: sysroot/lib/wasm32-emscripten/lto/libsockets.a... (this will be cached in "/tmp/tmp.kjuQXzx7UB/emsdk/upstream/emscripten/cache/sysroot/lib/wasm32-emscripten/lto/libsockets.a" for subsequent builds)
+system_libs:INFO: compiled 27 inputs in 0.56s
+cache:INFO:  - ok
+building:WARNING: Closure compiler completed with warnings:
+
+building:WARNING: /tmp/emscripten_temp_mk07giza/stockfish.jso3.js:41:15: WARNING - [JSC_PARSE_ERROR] Parse error. unknown @suppress parameter: typeMismatch
+  41| /** @suppress {typeMismatch} */fetch=null}Module["print"]=function(data){if(Module["listener"]){Module["listener"](data)}else{console.log(data)}};Module["printErr"]=function(data){if(Module["listener"]){Module["listener"](data)}else{console.error(data)}};Module["terminate"]=function(){if(typeof PThread!=="undefined"){PThread.terminateAllThreads()}};// end include: emscripten/pre.js
+                     ^
+
+/tmp/emscripten_temp_mk07giza/stockfish.jso3.js:41:31: WARNING - [JSC_TYPE_MISMATCH] assignment
+found   : null
+required: function((Request|URL|string), RequestInit=): Promise<Response>
+  41| /** @suppress {typeMismatch} */fetch=null}Module["print"]=function(data){if(Module["listener"]){Module["listener"](data)}else{console.log(data)}};Module["printErr"]=function(data){if(Module["listener"]){Module["listener"](data)}else{console.error(data)}};Module["terminate"]=function(){if(typeof PThread!=="undefined"){PThread.terminateAllThreads()}};// end include: emscripten/pre.js
+                                     ^^^^^^^^^^
+
+0 error(s), 2 warning(s), 57.9% typed
+
+building:WARNING: (rerun with -g1 linker flag for an unminified output)
+make[1]: Leaving directory '/tmp/tmp.kjuQXzx7UB/source/stockfish.js-0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6/src'
+Built stockfish-19-lite-single.js
+[
+  {
+    "file": "stockfish-19-lite-single.js",
+    "rebuilt_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+    "distributed_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+    "identical": true,
+    "rebuilt_bytes": 28230,
+    "distributed_bytes": 28230
+  },
+  {
+    "file": "stockfish-19-lite-single.wasm",
+    "rebuilt_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+    "distributed_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+    "identical": true,
+    "rebuilt_bytes": 1845971,
+    "distributed_bytes": 1845971
+  }
+]
+BUILD_OK; binary equality is a separate result. Mismatches require review; no replacement or deployment.

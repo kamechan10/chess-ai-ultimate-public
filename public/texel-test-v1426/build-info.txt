@@ -1,0 +1,36 @@
+Chess AI Ultimate Ver.1.4.26 — Texel standalone test
+Source: https://github.com/enricosammy/texel-wasm (wasm branch)
+Revision: 0fdc1bb1fdc1d61daafef8d4b887178aaffe0dae
+Base: Texel 1.08 / Peter Österlund; WASM port: enricosammy
+Emscripten SDK: 4.0.23; build-wasm.sh --node (worker,node)
+License: GPL v3 or later; COPYING and corresponding source included.
+The test kit wrapper is provided under GPL v3 or later.
+
+Current 1.4.27.4: Historical private development repository GitHub Actions #2, SDK 4.0.23, build-wasm.sh --node. Adopt rebuilt files; JS identical to old, WASM differs. Three start-position Strength smoke tests passed; not Elo calibration.
+{
+  "run": 2,
+  "commit": "3c30493c32babde33be571a587d267e6761bb88a",
+  "sdk": "4.0.23",
+  "source": "public/texel-test-v1426/texel-corresponding-source.tar.gz",
+  "source_sha256": "4a9e711af1f6f437681ebdc4e869f53759157c9e7bdbff168ac107497a4dee26",
+  "artifact_sha256": "44499b0e9862db3d207a5a0b2fa34815a7e949afbaba45ec4ee5e624b9e8dbdb",
+  "comparison": [
+    {
+      "file": "texel.js",
+      "rebuilt_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+      "distributed_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+      "identical": true,
+      "rebuilt_bytes": 74619,
+      "distributed_bytes": 74619
+    },
+    {
+      "file": "texel.wasm",
+      "rebuilt_sha256": "9b7d2cbf8d20d07b849550f3684e7981442c1f9882c18772b1e31070b0658db1",
+      "distributed_sha256": "a34fbcbf3d01bfe6bb7e8b111cd8c457a5a55985e237e82c7e800207cdf3d888",
+      "identical": false,
+      "rebuilt_bytes": 786202,
+      "distributed_bytes": 786571
+    }
+  ],
+  "worker_sha256": "27bd599b93bb65528b94a668afe940356cf4923c70755ddc7f5a2e235b620a73"
+}

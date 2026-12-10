@@ -1,0 +1,1 @@
+Rodent: bundled build.sh completed its 13-profile UCI smoke test; see build.log.

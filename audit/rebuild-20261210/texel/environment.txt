@@ -1,0 +1,12 @@
+Engine: texel
+SDK: 4.0.23
+Commit: 3c30493c32babde33be571a587d267e6761bb88a
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 4.0.23 (7a5d93b50f6a3a35e85a0d2fc9e667b8498e6aed)
+Copyright (C) 2026 the Emscripten authors (see AUTHORS.txt)
+This is free and open source software under the MIT license.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+v22.23.5
+cmake version 3.31.6
+4a9e711af1f6f437681ebdc4e869f53759157c9e7bdbff168ac107497a4dee26  /home/runner/work/chess-ai-ultimate/chess-ai-ultimate/public/texel-test-v1426/texel-corresponding-source.tar.gz
+27bd599b93bb65528b94a668afe940356cf4923c70755ddc7f5a2e235b620a73  /home/runner/work/chess-ai-ultimate/chess-ai-ultimate/public/texel-test-v1426/texel-worker.js

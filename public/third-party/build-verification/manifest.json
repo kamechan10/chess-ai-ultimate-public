@@ -1,0 +1,101 @@
+{
+  "version": "1.4.27.4",
+  "date": "2026-12-10",
+  "repository": "kamechan10/chess-ai-ultimate",
+  "records": {
+    "rodent": {
+      "run": 2,
+      "commit": "3c30493c32babde33be571a587d267e6761bb88a",
+      "sdk": "4.0.23",
+      "source": "public/rodent/rodent-corresponding-source.tar.gz",
+      "source_sha256": "e6869006b8b72f7039b5f640021ed86a7a260253583cb6284b916b957178cb60",
+      "artifact_sha256": "4fc7c59bb78e2602151991bddcecb341ed39a248a9f367161447912f9918277f",
+      "comparison": [
+        {
+          "file": "rodent-core.js",
+          "rebuilt_sha256": "53fa78c3f46067c89d89a933f5cad0cf79ab1f63617912f6cef919930fd6b445",
+          "distributed_sha256": "b94a2a172ed8b890622d8089c0e37ea13578dbf07eeb65c90c9deb54962f3c85",
+          "identical": false,
+          "rebuilt_bytes": 64489,
+          "distributed_bytes": 68966
+        },
+        {
+          "file": "rodent-core.wasm",
+          "rebuilt_sha256": "429ab1b7a7067a701d5828efd6531c3821b09b017d39fc844ba42fd66c65eb6f",
+          "distributed_sha256": "02127286b4713381b13b26a0db3b7616607b9f6e75f7d124eb1969b29e09c509",
+          "identical": false,
+          "rebuilt_bytes": 356729,
+          "distributed_bytes": 439818
+        }
+      ],
+      "worker_sha256": "beadf37c378d276ec0165ff014e3422dbd2d1936ba22bfe659f78e1d270f849f"
+    },
+    "texel": {
+      "run": 2,
+      "commit": "3c30493c32babde33be571a587d267e6761bb88a",
+      "sdk": "4.0.23",
+      "source": "public/texel-test-v1426/texel-corresponding-source.tar.gz",
+      "source_sha256": "4a9e711af1f6f437681ebdc4e869f53759157c9e7bdbff168ac107497a4dee26",
+      "artifact_sha256": "44499b0e9862db3d207a5a0b2fa34815a7e949afbaba45ec4ee5e624b9e8dbdb",
+      "comparison": [
+        {
+          "file": "texel.js",
+          "rebuilt_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+          "distributed_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+          "identical": true,
+          "rebuilt_bytes": 74619,
+          "distributed_bytes": 74619
+        },
+        {
+          "file": "texel.wasm",
+          "rebuilt_sha256": "9b7d2cbf8d20d07b849550f3684e7981442c1f9882c18772b1e31070b0658db1",
+          "distributed_sha256": "a34fbcbf3d01bfe6bb7e8b111cd8c457a5a55985e237e82c7e800207cdf3d888",
+          "identical": false,
+          "rebuilt_bytes": 786202,
+          "distributed_bytes": 786571
+        }
+      ],
+      "worker_sha256": "27bd599b93bb65528b94a668afe940356cf4923c70755ddc7f5a2e235b620a73"
+    },
+    "stockfish": {
+      "run": 1,
+      "commit": "9a41c6cfbe002b1a904b39947b307e66e70dd1ec",
+      "sdk": "6.0.9",
+      "artifact_sha256": "ca927efde69f3215a28d395ce3acae6de9769d9a3ddf5489f9fa440d820772f0",
+      "comparison": [
+        {
+          "file": "stockfish-19-lite-single.js",
+          "rebuilt_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+          "distributed_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+          "identical": true,
+          "rebuilt_bytes": 28230,
+          "distributed_bytes": 28230
+        },
+        {
+          "file": "stockfish-19-lite-single.wasm",
+          "rebuilt_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+          "distributed_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+          "identical": true,
+          "rebuilt_bytes": 1845971,
+          "distributed_bytes": 1845971
+        }
+      ]
+    }
+  },
+  "android_test": {
+    "tested_version": "1.4.27.2",
+    "date": "2026-12-10",
+    "device": "Xiaomi Pad 6S Pro",
+    "browser": "Chrome",
+    "origin": "local",
+    "evidence": "publisher screenshots and report",
+    "rodent": "Fischer style Lv.3, 8 plies",
+    "texel": "target Elo 400, 10 plies",
+    "stockfish_hint_seconds": 10.3,
+    "stockfish_candidates_seconds": 15.3,
+    "limitations": "No long game or strength-equivalence test; candidate version uses identical binaries; hosted environment untested."
+  },
+  "repository_role": "historical private build repository; run and commit IDs refer to historical builds, not the public repository",
+  "public_source_repository": "kamechan10/chess-ai-ultimate-public",
+  "public_source_tag": "v1.4.27.4"
+}

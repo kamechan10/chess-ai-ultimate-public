@@ -1,0 +1,18 @@
+[
+  {
+    "file": "texel.js",
+    "rebuilt_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+    "distributed_sha256": "279453f882038120d068fbc7791839a87896aead64a841b23769d64e6b798183",
+    "identical": true,
+    "rebuilt_bytes": 74619,
+    "distributed_bytes": 74619
+  },
+  {
+    "file": "texel.wasm",
+    "rebuilt_sha256": "9b7d2cbf8d20d07b849550f3684e7981442c1f9882c18772b1e31070b0658db1",
+    "distributed_sha256": "a34fbcbf3d01bfe6bb7e8b111cd8c457a5a55985e237e82c7e800207cdf3d888",
+    "identical": false,
+    "rebuilt_bytes": 786202,
+    "distributed_bytes": 786571
+  }
+]

@@ -1,0 +1,32 @@
+Chess AI Ultimate ライセンス資料取得ツール Ver.1.0
+資料取得結果: 必要資料取得完了
+
+OK stockfish-js-v19.0.1-source.zip
+  URL: https://github.com/nmrugg/stockfish.js/archive/0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6.zip
+  SHA-256: 9e0402ed0d819a0e46559f2ddb4b1bcb8e8497944fd73cf9e6d9ecd11d92eaf2
+  サイズ: 521588
+  確認: {"commit": "0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6", "version": "19.0.1", "license_file": "Copying.txt", "files": 145, "build_command": "npm run build-single-lite", "nnue": "nn-61e7af4bb97d.nnue", "embedded_nnue_files": []}
+OK nn-61e7af4bb97d.nnue
+  URL: https://tests.stockfishchess.org/api/nn/nn-61e7af4bb97d.nnue
+  SHA-256: 61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b
+  サイズ: 1166381
+  確認: {"sha256_prefix_verified": true, "expected_prefix": "61e7af4bb97d"}
+OK stockfish-v19.0.1-release.json
+  URL: https://api.github.com/repos/nmrugg/stockfish.js/releases/tags/v19.0.1
+  SHA-256: 6a924df7bf33727e65e6577e0ee823a11904f5fcb654eafb52806cad02d838f6
+  サイズ: 15652
+  確認: {"stockfish-19-lite-single.js": {"bytes": 28230, "official_digest": "sha256:ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a", "url": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.1/stockfish-19-lite-single.js", "local_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a", "local_bytes": 28230, "official_hash_match": true}, "stockfish-19-lite-single.wasm": {"bytes": 1845971, "official_digest": "sha256:ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de", "url": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.1/stockfish-19-lite-single.wasm", "local_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de", "local_bytes": 1845971, "official_hash_match": true}}
+OK lichess-commit.json
+  URL: https://api.github.com/repos/lichess-org/chess-openings/commits/master
+  SHA-256: 3b962ba5f8708abe5489abcb87c11e8601534f4efdc0c0dbb964abf5500c95eb
+  サイズ: 6036
+  確認: {"commit": "48a8c0e733facfdc9a3723fe882e51ec28014074"}
+OK lichess-chess-openings-48a8c0e733facfdc9a3723fe882e51ec28014074.zip
+  URL: https://github.com/lichess-org/chess-openings/archive/48a8c0e733facfdc9a3723fe882e51ec28014074.zip
+  SHA-256: 3f4a89c23f19d1ec1340c5425884f67ec3b0166b8bac50ebd75c6ef2cf3b91a1
+  サイズ: 66899
+  確認: {"commit": "48a8c0e733facfdc9a3723fe882e51ec28014074", "license_files": ["COPYING.txt"], "rows": {"a.tsv": 823, "b.tsv": 781, "c.tsv": 1250, "d.tsv": 644, "e.tsv": 367}, "total_rows": 3865}
+
+収集・構造確認のみ。対応ソースの再ビルド、著作権適合性、既存教材との照合は未実施。
+SHA-256は取得後の記録。NNUEは名前の先頭12桁との照合。アーカイブの独立した公式チェックサムは未確認。
+公開・アップロード・チェスAI本体変更は行っていません。

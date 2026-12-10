@@ -1,0 +1,32 @@
+Rodent IV — Chess AI Ultimate 1.4.27.4
+Historical private development repository GitHub Actions #2, commit 3c30493c32babde33be571a587d267e6761bb88a
+Emscripten 4.0.23; unpack rodent-corresponding-source.tar.gz; bash build.sh
+JS/WASM: adopt candidate files from this build; worker unchanged. 13-profile UCI smoke test passed.
+Original compiler version unknown; no claim of equal strength.
+{
+  "run": 2,
+  "commit": "3c30493c32babde33be571a587d267e6761bb88a",
+  "sdk": "4.0.23",
+  "source": "public/rodent/rodent-corresponding-source.tar.gz",
+  "source_sha256": "e6869006b8b72f7039b5f640021ed86a7a260253583cb6284b916b957178cb60",
+  "artifact_sha256": "4fc7c59bb78e2602151991bddcecb341ed39a248a9f367161447912f9918277f",
+  "comparison": [
+    {
+      "file": "rodent-core.js",
+      "rebuilt_sha256": "53fa78c3f46067c89d89a933f5cad0cf79ab1f63617912f6cef919930fd6b445",
+      "distributed_sha256": "b94a2a172ed8b890622d8089c0e37ea13578dbf07eeb65c90c9deb54962f3c85",
+      "identical": false,
+      "rebuilt_bytes": 64489,
+      "distributed_bytes": 68966
+    },
+    {
+      "file": "rodent-core.wasm",
+      "rebuilt_sha256": "429ab1b7a7067a701d5828efd6531c3821b09b017d39fc844ba42fd66c65eb6f",
+      "distributed_sha256": "02127286b4713381b13b26a0db3b7616607b9f6e75f7d124eb1969b29e09c509",
+      "identical": false,
+      "rebuilt_bytes": 356729,
+      "distributed_bytes": 439818
+    }
+  ],
+  "worker_sha256": "beadf37c378d276ec0165ff014e3422dbd2d1936ba22bfe659f78e1d270f849f"
+}

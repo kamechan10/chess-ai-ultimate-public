@@ -1,0 +1,9 @@
+Stockfish.js v19.0.1 Lite single-thread — 対応ソース資料
+上流コミット: 0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6
+取得元: https://github.com/nmrugg/stockfish.js/tree/0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6
+元アーカイブとNNUEは無改変で保管。結合ZIPは元ソースに src/nn-61e7af4bb97d.nnue を追加したもの。
+ビルド環境: 上流指定 Emscripten 6.0.9、Node.js/npm、make。
+ソースZIP展開後、Emscriptenを有効にしソースディレクトリで npm install、npm run build-single-lite を実行する。上流README/build.jsを参照。
+NNUE SHA256: 61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b
+公式バイナリの期待ハッシュは stockfish-v19.0.1-release.json に収録。
+2026-12-10 GitHub Actions #1: SDK 6.0.9で再ビルドし、公式JS・WASMとSHA-256完全一致。検証記録は audit/rebuild-20261210/stockfish/ を参照。

@@ -1,0 +1,161 @@
+Engine: rodent
+SDK: 4.0.23
+Commit: 3c30493c32babde33be571a587d267e6761bb88a
+Rodent: candidate SDK only; original version unknown.
+.firebaserc: OK
+.gitignore: OK
+README.md: OK
+VALIDATION.txt: OK
+audit/REPORT.txt: OK
+audit/SHA256SUMS.txt: OK
+audit/manifest.json: OK
+diagnostics/texel/SHA256SUMS: OK
+diagnostics/texel/test-results.txt: OK
+diagnostics/texel/texel-cases.js: OK
+diagnostics/texel/texel-test.html: OK
+firebase.json: OK
+public/LICENSE.txt: OK
+public/index.html: OK
+public/licenses.html: OK
+public/privacy.html: OK
+public/rodent/LICENSE.txt: OK
+public/rodent/rodent-core.js: OK
+public/rodent/rodent-core.wasm: OK
+public/rodent/rodent-corresponding-source.tar.gz: OK
+public/rodent/rodent-worker.js: OK
+public/sources.html: OK
+public/texel-test-v1426/COPYING: OK
+public/texel-test-v1426/build-info.txt: OK
+public/texel-test-v1426/texel-corresponding-source.tar.gz: OK
+public/texel-test-v1426/texel-worker.js: OK
+public/texel-test-v1426/texel.js: OK
+public/texel-test-v1426/texel.wasm: OK
+public/third-party/lichess/COPYING.txt: OK
+public/third-party/lichess/README.md: OK
+public/third-party/lichess/a.tsv: OK
+public/third-party/lichess/b.tsv: OK
+public/third-party/lichess/c.tsv: OK
+public/third-party/lichess/d.tsv: OK
+public/third-party/lichess/e.tsv: OK
+public/third-party/lichess/lesson-provenance.tsv: OK
+public/third-party/lichess/lichess-chess-openings-48a8c0e733facfdc9a3723fe882e51ec28014074.zip: OK
+public/third-party/lichess/lichess-commit.json: OK
+public/third-party/lichess/opening-provenance.tsv: OK
+public/third-party/stockfish/AUTHORS: OK
+public/third-party/stockfish/BUILD-ja.txt: OK
+public/third-party/stockfish/Copying.txt: OK
+public/third-party/stockfish/README.md: OK
+public/third-party/stockfish/nn-61e7af4bb97d.nnue: OK
+public/third-party/stockfish/package.json: OK
+public/third-party/stockfish/stockfish-js-v19.0.1-source.zip: OK
+public/third-party/stockfish/stockfish-lite-corresponding-source-v19.0.1.zip: OK
+public/third-party/stockfish/stockfish-v19.0.1-release.json: OK
+tools/check_preparation.py: OK
+tools/check_release_gate.py: OK
+tools/prepare_stockfish.py: OK
+stockfish-19-lite-single.js ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a
+stockfish-19-lite-single.wasm ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de
+静的構成チェック: 合格
+正式公開不可：対応ソース・教材の権利・実機・API・公開先等の最終確認は別途必要です。
+Cloning into '/tmp/tmp.cGW8LeFViu/emsdk'...
+Note: switching to 'c0bb220cb6e6f4e0fabb6f6db9efd53390ef5e56'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Resolving SDK version '4.0.23' to 'sdk-releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'
+Installing SDK 'sdk-releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'..
+Installing tool 'node-22.16.0-64bit'..
+Downloading: /tmp/tmp.cGW8LeFViu/emsdk/downloads/node-v22.16.0-linux-x64.tar.xz from https://storage.googleapis.com/webassembly/emscripten-releases-builds/deps/node-v22.16.0-linux-x64.tar.xz, 30425588 Bytes
+ [----------------------------------------------------------------------------]
+Unpacking '/tmp/tmp.cGW8LeFViu/emsdk/downloads/node-v22.16.0-linux-x64.tar.xz' to '/tmp/tmp.cGW8LeFViu/emsdk/node/22.16.0_64bit'
+Done installing tool 'node-22.16.0-64bit'.
+Installing tool 'releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'..
+Downloading: /tmp/tmp.cGW8LeFViu/emsdk/downloads/aaa43392544d695232b70eda706d751f18980c2a-wasm-binaries.tar.xz from https://storage.googleapis.com/webassembly/emscripten-releases-builds/linux/aaa43392544d695232b70eda706d751f18980c2a/wasm-binaries.tar.xz, 356114228 Bytes
+ [----------------------------------------------------------------------------]
+Unpacking '/tmp/tmp.cGW8LeFViu/emsdk/downloads/aaa43392544d695232b70eda706d751f18980c2a-wasm-binaries.tar.xz' to '/tmp/tmp.cGW8LeFViu/emsdk/upstream'
+Done installing tool 'releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'.
+Done installing SDK 'sdk-releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'.
+Resolving SDK version '4.0.23' to 'sdk-releases-aaa43392544d695232b70eda706d751f18980c2a-64bit'
+Setting the following tools as active:
+   node-22.16.0-64bit
+   releases-aaa43392544d695232b70eda706d751f18980c2a-64bit
+
+Next steps:
+- To conveniently access emsdk tools from the command line,
+  consider adding the following directories to your PATH:
+    /tmp/tmp.cGW8LeFViu/emsdk
+    /tmp/tmp.cGW8LeFViu/emsdk/upstream/emscripten
+- This can be done for the current shell by running:
+    source "/tmp/tmp.cGW8LeFViu/emsdk/emsdk_env.sh"
+- Configure emsdk in your shell startup scripts by running:
+    echo 'source "/tmp/tmp.cGW8LeFViu/emsdk/emsdk_env.sh"' >> $HOME/.bash_profile
+Setting up EMSDK environment (suppress these messages with EMSDK_QUIET=1)
+Adding directories to PATH:
+PATH += /tmp/tmp.cGW8LeFViu/emsdk
+PATH += /tmp/tmp.cGW8LeFViu/emsdk/upstream/emscripten
+
+Setting environment variables:
+PATH = /tmp/tmp.cGW8LeFViu/emsdk:/tmp/tmp.cGW8LeFViu/emsdk/upstream/emscripten:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
+EMSDK_NODE = /tmp/tmp.cGW8LeFViu/emsdk/node/22.16.0_64bit/bin/node
+shared:INFO: (Emscripten: Running sanity checks)
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 4.0.23 (7a5d93b50f6a3a35e85a0d2fc9e667b8498e6aed)
+Copyright (C) 2026 the Emscripten authors (see AUTHORS.txt)
+This is free and open source software under the MIT license.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+v22.23.5
+cmake version 3.31.6
+emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 4.0.23 (7a5d93b50f6a3a35e85a0d2fc9e667b8498e6aed)
+Copyright (C) 2026 the Emscripten authors (see AUTHORS.txt)
+This is free and open source software under the MIT license.
+There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Default: g1f3 OK
+Spitfire: d7d5 OK
+Defender: g1f3 OK
+Pawnsacker: g8f6 OK
+Steinitz: g1f3 OK
+Dynamic: d7d5 OK
+Tal: g1f3 OK
+Karpov: d7d5 OK
+Petrosian: e2e4 OK
+Morphy: g8f6 OK
+Fischer: g1f3 OK
+Reti: d7d5 OK
+Kasparov: g1f3 OK
+WASM UCI + profiles + bounded time smoke test passed.
+[
+  {
+    "file": "rodent-core.js",
+    "rebuilt_sha256": "53fa78c3f46067c89d89a933f5cad0cf79ab1f63617912f6cef919930fd6b445",
+    "distributed_sha256": "b94a2a172ed8b890622d8089c0e37ea13578dbf07eeb65c90c9deb54962f3c85",
+    "identical": false,
+    "rebuilt_bytes": 64489,
+    "distributed_bytes": 68966
+  },
+  {
+    "file": "rodent-core.wasm",
+    "rebuilt_sha256": "429ab1b7a7067a701d5828efd6531c3821b09b017d39fc844ba42fd66c65eb6f",
+    "distributed_sha256": "02127286b4713381b13b26a0db3b7616607b9f6e75f7d124eb1969b29e09c509",
+    "identical": false,
+    "rebuilt_bytes": 356729,
+    "distributed_bytes": 439818
+  }
+]
+COMPILE_OK; binary equality is a separate result. Mismatches require review; no replacement or deployment.
+e6869006b8b72f7039b5f640021ed86a7a260253583cb6284b916b957178cb60  /home/runner/work/chess-ai-ultimate/chess-ai-ultimate/public/rodent/rodent-corresponding-source.tar.gz
+beadf37c378d276ec0165ff014e3422dbd2d1936ba22bfe659f78e1d270f849f  /home/runner/work/chess-ai-ultimate/chess-ai-ultimate/public/rodent/rodent-worker.js
+VERIFICATION_OK; candidates only, not published or installed.

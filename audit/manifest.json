@@ -1,0 +1,117 @@
+{
+  "tool_version": "1.0",
+  "target": "Chess AI Ultimate 1.4.27",
+  "generated_utc": "2026-12-10T08:25:46.450950+00:00",
+  "required_materials_complete": true,
+  "files": [
+    {
+      "name": "stockfish-js-v19.0.1-source.zip",
+      "url": "https://github.com/nmrugg/stockfish.js/archive/0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6.zip",
+      "required": true,
+      "final_url": "https://codeload.github.com/nmrugg/stockfish.js/zip/0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6",
+      "retrieved_utc": "2026-12-10T08:25:41.063234+00:00",
+      "bytes": 521588,
+      "sha256": "9e0402ed0d819a0e46559f2ddb4b1bcb8e8497944fd73cf9e6d9ecd11d92eaf2",
+      "status": "OK",
+      "validation": {
+        "commit": "0d5dd7944f88c817c07a26bc4fb1905d5f9c46d6",
+        "version": "19.0.1",
+        "license_file": "Copying.txt",
+        "files": 145,
+        "build_command": "npm run build-single-lite",
+        "nnue": "nn-61e7af4bb97d.nnue",
+        "embedded_nnue_files": []
+      },
+      "reused": false
+    },
+    {
+      "name": "nn-61e7af4bb97d.nnue",
+      "url": "https://tests.stockfishchess.org/api/nn/nn-61e7af4bb97d.nnue",
+      "required": true,
+      "final_url": "https://data.stockfishchess.org/nn/nn-61e7af4bb97d.nnue",
+      "retrieved_utc": "2026-12-10T08:25:43.695437+00:00",
+      "bytes": 1166381,
+      "sha256": "61e7af4bb97d51eeeb25d322916f86513b5cd3a827ce189c98c6e31946f99e5b",
+      "status": "OK",
+      "validation": {
+        "sha256_prefix_verified": true,
+        "expected_prefix": "61e7af4bb97d"
+      },
+      "reused": false
+    },
+    {
+      "name": "stockfish-v19.0.1-release.json",
+      "url": "https://api.github.com/repos/nmrugg/stockfish.js/releases/tags/v19.0.1",
+      "required": false,
+      "final_url": "https://api.github.com/repos/nmrugg/stockfish.js/releases/tags/v19.0.1",
+      "retrieved_utc": "2026-12-10T08:25:44.440139+00:00",
+      "bytes": 15652,
+      "sha256": "6a924df7bf33727e65e6577e0ee823a11904f5fcb654eafb52806cad02d838f6",
+      "status": "OK",
+      "validation": {
+        "stockfish-19-lite-single.js": {
+          "bytes": 28230,
+          "official_digest": "sha256:ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+          "url": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.1/stockfish-19-lite-single.js",
+          "local_sha256": "ccb130d7ff29408531c47d859a49f91d59d4f482d05a53eb1a3231a4f624c91a",
+          "local_bytes": 28230,
+          "official_hash_match": true
+        },
+        "stockfish-19-lite-single.wasm": {
+          "bytes": 1845971,
+          "official_digest": "sha256:ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+          "url": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.1/stockfish-19-lite-single.wasm",
+          "local_sha256": "ee4f115bdb2d32cadf96cada104a05b5ec257d7ad6f57582190b49bc71f096de",
+          "local_bytes": 1845971,
+          "official_hash_match": true
+        }
+      },
+      "reused": false
+    },
+    {
+      "name": "lichess-commit.json",
+      "url": "https://api.github.com/repos/lichess-org/chess-openings/commits/master",
+      "required": true,
+      "final_url": "https://api.github.com/repos/lichess-org/chess-openings/commits/master",
+      "retrieved_utc": "2026-12-10T08:25:45.055734+00:00",
+      "bytes": 6036,
+      "sha256": "3b962ba5f8708abe5489abcb87c11e8601534f4efdc0c0dbb964abf5500c95eb",
+      "status": "OK",
+      "validation": {
+        "commit": "48a8c0e733facfdc9a3723fe882e51ec28014074"
+      },
+      "reused": false
+    },
+    {
+      "name": "lichess-chess-openings-48a8c0e733facfdc9a3723fe882e51ec28014074.zip",
+      "url": "https://github.com/lichess-org/chess-openings/archive/48a8c0e733facfdc9a3723fe882e51ec28014074.zip",
+      "required": true,
+      "final_url": "https://codeload.github.com/lichess-org/chess-openings/zip/48a8c0e733facfdc9a3723fe882e51ec28014074",
+      "retrieved_utc": "2026-12-10T08:25:46.422385+00:00",
+      "bytes": 66899,
+      "sha256": "3f4a89c23f19d1ec1340c5425884f67ec3b0166b8bac50ebd75c6ef2cf3b91a1",
+      "status": "OK",
+      "validation": {
+        "commit": "48a8c0e733facfdc9a3723fe882e51ec28014074",
+        "license_files": [
+          "COPYING.txt"
+        ],
+        "rows": {
+          "a.tsv": 823,
+          "b.tsv": 781,
+          "c.tsv": 1250,
+          "d.tsv": 644,
+          "e.tsv": 367
+        },
+        "total_rows": 3865
+      },
+      "reused": false
+    }
+  ],
+  "skipped": [],
+  "notes": [
+    "収集・構造確認のみ。対応ソースの再ビルド、著作権適合性、既存教材との照合は未実施。",
+    "SHA-256は取得後の記録。NNUEは名前の先頭12桁との照合。アーカイブの独立した公式チェックサムは未確認。",
+    "公開・アップロード・チェスAI本体変更は行っていません。"
+  ]
+}

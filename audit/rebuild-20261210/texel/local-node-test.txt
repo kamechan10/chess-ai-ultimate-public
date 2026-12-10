@@ -1,0 +1,136 @@
+id name Texel 1.08 32-bit
+id author Peter Osterlund
+option name UCI_EngineAbout type string default Texel 1.08 32-bit by Peter Osterlund, see https://github.com/peterosterlund2/texel
+option name Threads type spin default 1 min 1 max 512
+option name Hash type spin default 16 min 1 max 1048576
+option name MultiPV type spin default 1 min 1 max 256
+option name Ponder type check default false
+option name UCI_AnalyseMode type check default false
+option name OwnBook type check default false
+option name BookFile type string default 
+option name UseNullMove type check default true
+option name AnalysisAgeHash type check default true
+option name Clear Hash type button
+option name Strength type spin default 1000 min 0 max 1000
+option name MaxNPS type spin default 0 min 0 max 10000000
+option name UCI_LimitStrength type check default false
+option name UCI_Elo type spin default 1500 min -625 max 2540
+option name Contempt type spin default 0 min -2000 max 2000
+option name AnalyzeContempt type spin default 0 min -2000 max 2000
+option name AutoContempt type check default false
+option name ContemptFile type string default 
+option name UCI_Opponent type string default 
+option name GaviotaTbPath type string default 
+option name GaviotaTbCache type spin default 1 min 1 max 2047
+option name SyzygyPath type string default 
+option name MinProbeDepth type spin default 1 min 0 max 100
+option name MinProbeDepth6 type spin default 1 min 0 max 100
+option name MinProbeDepth7 type spin default 12 min 0 max 100
+option name BufferTime type spin default 1000 min 1 max 10000
+uciok
+readyok
+info depth 1
+info depth 1 score cp 6 time 2 nodes 1 nps 500 pv g2g3
+info depth 2
+info depth 2 score cp 12 time 2 nodes 22 nps 11000 pv g2g3 b8a6
+info depth 3
+info depth 3 score cp 51 lowerbound time 3 nodes 163 nps 54333 pv g2g3 b8a6 f1g2
+info depth 3 score cp 51 time 3 nodes 249 nps 83000 pv g2g3 b8a6 f1g2
+info depth 4
+info depth 4 score cp 79 lowerbound time 4 nodes 746 nps 186500 pv g2g3 b8a6 f1g2
+info depth 4 score cp 79 time 4 nodes 1220 nps 305000 pv g2g3 b8a6 f1g2 a8b8
+info depth 5
+info depth 5 score cp 8 upperbound time 5 nodes 1543 nps 308600 pv g2g3 b8a6 f1g2 a8b8
+info depth 5 score cp 8 time 10 nodes 5030 nps 503000 pv g2g3 b8a6 f1g2 a8b8 g2f1
+info depth 6
+info depth 6 score cp 12 time 21 nodes 19388 nps 923238 pv g2g3 b8a6 f1g2 a8b8 g2f1 b8a8
+info depth 7
+info depth 7 score cp 51 lowerbound time 122 nodes 187651 nps 1538122 pv g2g3 b8a6 f1g2 a8b8 g2f1 b8a8 f1g2
+info depth 7 score cp 51 time 160 nodes 258883 nps 1618018 pv g2g3 b8a6 f1g2 a8b8 g2f1 b8a8 f1g2
+info depth 8
+info nodes 336296 nps 1673114 hashfull 197 time 201
+bestmove g2g3 ponder b8a6
+PASS Strength 0: bestmove g2g3 ponder b8a6
+info depth 1
+info depth 1 score cp 1 time 0 nodes 1 nps 0 pv b1a3
+info depth 1 score cp 37 lowerbound time 0 nodes 2 nps 0 pv b1c3
+info depth 1 score cp 37 time 1 nodes 3 nps 3000 pv b1c3
+info depth 2
+info depth 2 score cp 8 upperbound time 1 nodes 24 nps 24000 pv b1c3 b8c6
+info depth 2 score cp 6 time 1 nodes 45 nps 45000 pv b1c3 e7e6
+info depth 2 score cp 9 lowerbound time 1 nodes 49 nps 49000 pv e2e3
+info depth 2 score cp 8 time 1 nodes 70 nps 70000 pv e2e3 e7e6
+info depth 3
+info depth 3 score cp 23 lowerbound time 1 nodes 141 nps 141000 pv e2e3 e7e6 f1e2
+info depth 3 score cp 27 time 2 nodes 215 nps 107500 pv e2e3 d7d6 f1e2
+info depth 3 score cp 31 lowerbound time 2 nodes 226 nps 113000 pv b1c3 e7e6 g1f3
+info depth 3 score cp 34 time 2 nodes 289 nps 144500 pv b1c3 e7e6 g1f3
+info depth 4
+info depth 4 score cp 16 upperbound time 2 nodes 340 nps 170000 pv b1c3 e7e6 g1f3 b8c6
+info depth 4 score cp -1 upperbound time 2 nodes 401 nps 200500 pv b1c3 e7e6 g1f3 b8c6
+info depth 4 score cp -1 time 2 nodes 479 nps 239500 pv b1c3 e7e6 g1f3 b8c6
+info depth 4 score cp 7 lowerbound time 2 nodes 499 nps 249500 pv e2e3 d7d6 f1e2
+info depth 4 score cp 8 time 3 nodes 901 nps 300333 pv e2e3 e7e6 b1c3 b8c6
+info depth 5
+info depth 5 score cp 27 lowerbound time 3 nodes 1230 nps 410000 pv e2e3 e7e6 b1c3 b8c6 g1f3
+info depth 5 score cp 27 time 3 nodes 1527 nps 509000 pv e2e3 d7d6 f1e2 g8f6 b1c3
+info depth 5 score cp 34 lowerbound time 3 nodes 1577 nps 525666 pv b1c3 e7e6 g1f3 b8c6 e2e3
+info depth 5 score cp 34 time 4 nodes 1723 nps 430750 pv b1c3 e7e6 g1f3 b8c6 e2e3
+info depth 6
+info depth 6 score cp 8 upperbound time 5 nodes 1857 nps 371400 pv b1c3 e7e6 g1f3 b8c6 e2e3 g8f6
+info depth 6 score cp 8 time 5 nodes 2072 nps 414400 pv b1c3 e7e6 g1f3 b8c6 e2e3 g8f6
+info depth 7
+info depth 7 score cp 12 time 6 nodes 3284 nps 547333 pv b1c3 e7e6 g1f3 b8c6 e2e3 g8f6 f1e2
+info depth 8
+info depth 8 score cp -3 upperbound time 9 nodes 6397 nps 710777 pv b1c3 e7e6 g1f3 b8c6 e2e3 g8f6 f1e2 f8d6
+info depth 8 score cp 27 lowerbound time 14 nodes 15324 nps 1094571 pv b1c3 e7e6 e2e4 b8c6 g1f3 g8f6 d2d4
+info depth 8 score cp 14 time 24 nodes 29765 nps 1240208 pv b1c3 d7d5 e2e4 d5e4 c3e4 g8f6 e4f6 g7f6 g1f3 b8c6 d2d4
+info depth 8 score cp 18 lowerbound time 32 nodes 40305 nps 1259531 pv e2e4 b8c6 g1f3 e7e6 b1c3 g8f6 d2d4
+info depth 8 score cp 33 lowerbound time 40 nodes 52087 nps 1302175 pv e2e4 b8c6 g1f3 e7e6 b1c3 g8f6 d2d4
+info depth 8 score cp 38 time 46 nodes 59551 nps 1294586 pv e2e4 e7e5 b1c3 b8c6 g1f3 g8f6 d2d4 e5d4 f3d4
+info depth 9
+info depth 9 score cp 28 time 74 nodes 99826 nps 1349000 pv e2e4 e7e5 b1c3 b8c6 g1f3 d8f6 f1b5 b7b6 b5e2
+info nodes 284344 nps 1421720 hashfull 165 time 200
+bestmove e2e4 ponder e7e5
+PASS Strength 500: bestmove e2e4 ponder e7e5
+info depth 1
+info depth 1 score cp 1 time 0 nodes 1 nps 0 pv b1a3
+info depth 1 score cp 37 lowerbound time 0 nodes 2 nps 0 pv b1c3
+info depth 1 score cp 37 time 0 nodes 3 nps 0 pv b1c3
+info depth 2
+info depth 2 score cp 8 upperbound time 0 nodes 24 nps 0 pv b1c3 b8c6
+info depth 2 score cp 6 time 0 nodes 45 nps 0 pv b1c3 e7e6
+info depth 2 score cp 9 lowerbound time 0 nodes 49 nps 0 pv e2e3
+info depth 2 score cp 8 time 1 nodes 70 nps 70000 pv e2e3 e7e6
+info depth 3
+info depth 3 score cp 23 lowerbound time 1 nodes 141 nps 141000 pv e2e3 e7e6 f1e2
+info depth 3 score cp 38 lowerbound time 1 nodes 191 nps 191000 pv e2e3 e7e6 b1c3
+info depth 3 score cp 41 time 1 nodes 243 nps 243000 pv e2e3 e7e6 b1c3
+info depth 4
+info depth 4 score cp 19 upperbound time 1 nodes 307 nps 307000 pv e2e3 e7e6 b1c3 b8c6
+info depth 4 score cp 8 time 1 nodes 395 nps 395000 pv e2e3 e7e6 b1c3 b8c6
+info depth 5
+info depth 5 score cp 19 time 2 nodes 774 nps 387000 pv e2e3 e7e6 f1d3 d8g5 g2g3
+info depth 6
+info depth 6 score cp 3 upperbound time 2 nodes 1042 nps 521000 pv e2e3 e7e6 f1d3 d8g5 g2g3 b8c6
+info depth 6 score cp 8 time 2 nodes 1458 nps 729000 pv e2e3 e7e6 g1f3 b8c6 b1c3 g8f6
+info depth 7
+info depth 7 score cp 23 lowerbound time 3 nodes 2396 nps 798666 pv e2e3 e7e6 g1f3 b8c6 b1c3 g8f6 f1d3
+info depth 7 score cp 33 time 3 nodes 2764 nps 921333 pv e2e3 e7e6 g1f3 b8c6 b1c3 g8f6 f1d3
+info depth 8
+info depth 8 score cp 18 upperbound time 4 nodes 3974 nps 993500 pv e2e3 e7e6 g1f3 b8c6 b1c3 g8f6 f1d3 f8d6
+info depth 8 score cp 8 time 5 nodes 5411 nps 1082200 pv e2e3 e7e6 g1f3 b8c6 b1c3 g8f6 f1d3 f8d6
+info depth 8 score cp 9 lowerbound time 7 nodes 7431 nps 1061571 pv e2e4 b8c6 d2d4
+info depth 8 score cp 15 time 11 nodes 14446 nps 1313272 pv e2e4 d7d5 e4d5 g8f6 c2c4 c7c6 d5c6 b8c6 b1c3
+info depth 9
+info depth 9 score cp 25 time 20 nodes 26159 nps 1307950 pv e2e4 d7d5 e4d5 g8f6 c2c4 c7c6 d2d4 c6d5 b1c3
+info depth 10
+info depth 10 score cp 10 upperbound time 37 nodes 49507 nps 1338027 pv e2e4 d7d5 e4d5 g8f6 c2c4 c7c6 d2d4 c6d5 b1c3 d5c4
+info depth 10 score cp 21 time 57 nodes 79608 nps 1396631 pv e2e4 c7c5 g1f3 b8c6 f1e2 d7d6 d2d4 c6d4 f3d4 c5d4 d1d4 c8d7
+info depth 11
+info depth 11 score cp 22 time 109 nodes 156182 nps 1432862 pv e2e4 d7d5 e4d5 g8f6 f1c4 f6d5 g1f3 c8f5 e1g1 b8c6 c4d5 d8d5 b1c3
+info depth 12
+info nodes 290204 nps 1451020 hashfull 173 time 200
+bestmove e2e4 ponder d7d5
+PASS Strength 1000: bestmove e2e4 ponder d7d5
+TEXEL_SMOKE_OK: 3 legal start-position moves; not Elo calibration

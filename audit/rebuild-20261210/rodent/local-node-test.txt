@@ -1,0 +1,14 @@
+Default: g1f3 OK
+Spitfire: d7d5 OK
+Defender: g1f3 OK
+Pawnsacker: g8f6 OK
+Steinitz: g1f3 OK
+Dynamic: d7d5 OK
+Tal: g1f3 OK
+Karpov: d7d5 OK
+Petrosian: e2e4 OK
+Morphy: g8f6 OK
+Fischer: g1f3 OK
+Reti: d7d5 OK
+Kasparov: g1f3 OK
+WASM UCI + profiles + bounded time smoke test passed.

@@ -1,0 +1,9 @@
+.firebase/
+.firebaserc
+firebase-debug.log*
+node_modules/
+__pycache__/
+
+ci-results/
+stockfish-download.json
+.chess-ai-local-test.json

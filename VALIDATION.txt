@@ -1,0 +1,4 @@
+Ver.1.4.27.4
+Inherited: engine binaries, corresponding sources, lesson data and prior build evidence. Historical Actions run IDs refer to the private development repository.
+New: public repository separation, fixed tag links, local heuristic private data checker, root GPL text, default Firebase deployment blocked.
+Pending: device display test, new empty private repository registration, Git history and author/committer review, anonymous tagged downloads, Firebase preview/API.
