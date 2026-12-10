@@ -1,4 +1,6 @@
-Ver.1.4.27.4
-Inherited: engine binaries, corresponding sources, lesson data and prior build evidence. Historical Actions run IDs refer to the private development repository.
-New: public repository separation, fixed tag links, local heuristic private data checker, root GPL text, default Firebase deployment blocked.
-Pending: device display test, new empty private repository registration, Git history and author/committer review, anonymous tagged downloads, Firebase preview/API.
+Ver.1.4.28 — Cloudflare Web Analytics / formal release labels
+Base: Ver.1.4.27.4 public preparation ZIP; deployed successfully 2026-12-10 as reported by publisher, preview checked on two tablets.
+Changed: app version/labels/source links; production-origin-only analytics loader; privacy policy; release plan and related local checks/docs.
+Preserved: engine binaries/sources, historical build logs/manifest, lesson data, licensing, Firebase configuration and deployment guard.
+Pending: local/preview runtime check, new public GitHub commit/tag/anonymous archive, actual deployment, production beacon network request and Cloudflare dashboard measurement.
+Static tests: all inline JS syntax PASS; beacon origin and duplicate handling (7 simulated cases) PASS; 34 unchanged public files in ZIP; 2 official Stockfish files required on device.

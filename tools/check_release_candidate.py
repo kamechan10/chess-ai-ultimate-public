@@ -51,6 +51,6 @@ def main():
  print('Firebase payload files (including Stockfish):',len(set(known)-excluded))
  print('GitHub-only source files:',len(excluded))
  for e in errors:print('ERROR:',e,file=sys.stderr)
- print('Candidate preflight:', 'FAIL' if errors else 'PASS');print('No deployment. Live preview, API, full archive link and history review remain separate checks.')
+ print('Release update preflight:', 'FAIL' if errors else 'PASS');print('No deployment. Live preview, API, full archive, history and analytics remain separate checks.')
  return int(bool(errors))
 if __name__=='__main__':sys.exit(main())

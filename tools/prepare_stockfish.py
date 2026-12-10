@@ -14,7 +14,7 @@ def main():
     for name,(size,sha) in ASSETS.items():
         dest=TARGET/name; old=Path.home()/'chess_ai_public_test_14271'/REL/name; older=Path.home()/'chess_ai_public_test_1427'/REL/name
         data=None
-        for f in (dest,Path.home()/'chess_ai_public_test_14273'/REL/name,Path.home()/'chess_ai_public_test_14272'/REL/name,old,older):
+        for f in (dest,Path.home()/'chess_ai_public_test_14274'/REL/name,Path.home()/'chess_ai_public_test_14273'/REL/name,Path.home()/'chess_ai_public_test_14272'/REL/name,old,older):
             if f.is_file() and verified(f.read_bytes(),name):
                 data=f.read_bytes();print('既存ファイル再利用（公式SHA-256一致）:',f,flush=True);break
         if data is None:
