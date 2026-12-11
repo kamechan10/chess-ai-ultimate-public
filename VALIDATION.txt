@@ -1,6 +1,5 @@
-Ver.1.4.28 — Cloudflare Web Analytics / formal release labels
-Base: Ver.1.4.27.4 public preparation ZIP; deployed successfully 2026-12-10 as reported by publisher, preview checked on two tablets.
-Changed: app version/labels/source links; production-origin-only analytics loader; privacy policy; release plan and related local checks/docs.
-Preserved: engine binaries/sources, historical build logs/manifest, lesson data, licensing, Firebase configuration and deployment guard.
-Pending: local/preview runtime check, new public GitHub commit/tag/anonymous archive, actual deployment, production beacon network request and Cloudflare dashboard measurement.
-Static tests: all inline JS syntax PASS; beacon origin and duplicate handling (7 simulated cases) PASS; 34 unchanged public files in ZIP; 2 official Stockfish files required on device.
+Ver.1.4.29 — Web search controls
+Base: approved Ver.1.4.28 public package and published Stockfish hashes.
+Android standalone: publisher reported four search areas working and two tablet layouts checked.
+Public: identical Web search patch applied; JS syntax checked offline. Engines and analytics unchanged.
+Pending: authenticated GitHub/Firebase checks, public deployment, post-deploy HTTP and actual browser checks.
