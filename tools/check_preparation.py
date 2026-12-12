@@ -13,7 +13,7 @@ for f,size in [('stockfish-19-lite-single.js',28230),('stockfish-19-lite-single.
     else: print(f,hashlib.sha256(path.read_bytes()).hexdigest())
 for f in ['third-party/stockfish/stockfish-lite-corresponding-source-v19.0.1.zip','third-party/stockfish/Copying.txt','third-party/lichess/COPYING.txt','third-party/lichess/opening-provenance.tsv','third-party/lichess/lesson-provenance.tsv']:
     if not (P/f).is_file():errors.append('資料不足: '+f)
-s=(P/'index.html').read_text();assert '1.4.29' in s
+s=(P/'index.html').read_text();assert '1.4.32.1' in s
 for pattern in ['value="stockfish-full"','stockfish-19-single','Stockfish 19 Full']:
     if pattern in s:errors.append('除外漏れ: '+pattern)
 for f in P.rglob('*'):
