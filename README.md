@@ -1,11 +1,11 @@
-# Chess AI Ultimate Ver.1.4.32.1（一般公開正式版）
-盤面拡大・AI解析高速化・初心者対応・駒デザイン・棋力区分統一版 — Created with ChatGPT
+# Chess AI Ultimate Ver.1.4.34（一般公開正式版）
+全画面対応・盤面拡大・マウスドラッグ＆ドロップ反映版 — Created with ChatGPT
 
 無料・広告なし・登録不要。開発・公開者：kamechan10。独自部分はGPL-3.0-only（権利を有する範囲）、第三者の原ライセンスは維持します。
 - 正式サイト: https://chess-ai-ultimate.web.app
 - 公開ソース: https://github.com/kamechan10/chess-ai-ultimate-public
-- 固定タグ: v1.4.32.1。旧タグv1.4.27.4・v1.4.28・v1.4.29は維持。
-- 横画面の盤面拡大・最大化修正、棋譜一括解析の高速／詳細選択、解析結果の再利用。
+- 固定タグ: v1.4.34。旧タグv1.4.27.4・v1.4.28・v1.4.29・v1.4.32.1は維持。
+- 通常盤の全画面切替・マウスドラッグ＆ドロップ、棋譜一括解析の高速／詳細選択、解析結果の再利用。
 - 新規利用時はレーティング指定・Elo 600。駒デザイン4種類、FIDE称号基準を参考にした独自棋力区分（公式棋力の保証ではありません）。
 - 既存のWeb検索、学習教材、Cloudflare Web Analytics、配信設定、Stockfish Lite・Rodent IV・Texelの公開用エンジンを維持。Fullは単体版のみ。
 

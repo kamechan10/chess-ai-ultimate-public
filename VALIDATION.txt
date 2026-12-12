@@ -1,5 +1,5 @@
-Ver.1.4.32.1 — Public integration of standalone layout, analysis, pieces and rating labels.
-Base: fixed Ver.1.4.29 public archive manifest and embedded public patch; standalone Ver.1.4.32.1 HTML matched its updater SHA-256.
-Android standalone: publisher reported board layouts, Lite and Full batch analysis, cache reuse, four piece styles, rating labels and reset to Elo 600.
-Public: same-origin Lite engine loader, public-only engine allowlist, source and privacy links, external lookup rate limit and production-only analytics retained. JS syntax and offline Chromium DOM smoke tests; no real engine/network/deployment test in this environment.
-Pending: authenticated GitHub/Firebase checks, public deployment, post-deploy HTTP and actual browser/engine checks.
+Ver.1.4.34 public integration of fullscreen and mouse drag-and-drop.
+Base: fixed Ver.1.4.32.1 public archive manifest; exact standalone HTML changes transferred to the public HTML, not the standalone engine configuration.
+Android standalone: publisher reported fullscreen layouts on both tablets, touch on both tablets, mouse on Xiaomi Pad 6S Pro. Windows PC not tested.
+Public: existing public engine assets, source links, privacy and production analytics retained. Local checks: JavaScript syntax and updater offline self-test.
+Pending: authenticated GitHub/Firebase checks, deployment, post-deploy HTTP and public browser tests.
